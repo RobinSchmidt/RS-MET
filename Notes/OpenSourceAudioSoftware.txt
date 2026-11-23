@@ -1369,6 +1369,11 @@ https://github.com/SebastianJiroSchlecht/fdnToolbox
 Frequency-Dependent Schroeder Allpass Filters
 https://github.com/SebastianJiroSchlecht/FrequencyDependentSchroederAllpass
 
+diff-fdn-colorless
+https://github.com/gdalsanto/diff-fdn-colorless
+-Optimization framework to tune a set of Feedback Delay Network (FDN) parameters (feedback matrix, 
+ input gains, and output gains)
+
 DAFX Book Stuff:
 https://www.dafx.de/DAFX_Book_Page_2nd_edition/matlab.html
 https://github.com/zeloe/DAFX
@@ -1433,7 +1438,7 @@ https://github.com/innermost47/grm-core
 -Global Relational Model core: a relational network solver where everything is written as relations 
  that must balance, solved together with propagated uncertainties. Tested on physics, a guitar 
  simulator, logic (3-SAT) and route optimisation (TSP).
-
+ 
 ----------------------------------------------------------------------------------------------------
 Numerical Math and Algorithms Libraries
 
@@ -2003,6 +2008,9 @@ https://github.com/inmusic-software/az0x-open-source
 M-VAVE FM-1 - Felucca (emulated)
 https://joakimeriksson.github.io/fm1-emu/?fw=felucca&mhz=100
 
+Roland Custom Plug-Out Ecosystem & BMC DSP SDK
+https://github.com/enorrmann/roland-plugout-reveng/
+-Build and run your own synthesizer engines on Roland hardware.
 
 AUDIO NOISE - 3D webgl audio visualisation
 https://github.com/neomiannay/audioNoise

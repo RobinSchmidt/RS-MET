@@ -223,8 +223,17 @@ Ideas:
 
   in updateSampleCount() to achieve that effect. Maybe n doesn't even need to be an integer. I 
   this case, we may just use round(n * lenNow). But no - that would lead to switching mid cycle
-  which is not a good idea.
-  
+  which is not a good idea. Maybe this n could be named "cycsPerLen" (cycles per length).
+
+- Maybe this "cycles per length" parameter could be interesting in combination with oversampling.
+  If we set it to the oversampling factor and then downsample naively (or with a very simple 
+  filter like taking an average over n samples), we might still get a pseudo alias free result 
+  because the aliasing products will again line up with the harmonics?  The rationale is that, for
+  example, a cycle length of 201 at n=2 will produce a base rate signal of exactly 100.5 samples. 
+  I'm not sure. Try it! Set up an experiment with oversampling = 2, set n to 2, set the desired 
+  cycle length to a half integer, downsample the result and look at the spectrum. Try it also with
+  n=3,4,... and other values for the desired length.
+
 - Maybe we could also switch after a fixed total number of samples which is independent from the 
   completion of the cycle. We would then always complete the currently running cycle, though. I'm
   not sure if that would still satisfy the requirement that the mean frequency is as the user says
