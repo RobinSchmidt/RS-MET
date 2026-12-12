@@ -210,6 +210,16 @@ Ideas:
   consider the probabilities as weights. At c = xxx.5, we do indeed only use 2 integer lengths 
   (both with probability 0.5). We could also say that we use 2 neighbors around the middle length.
 
+- Maybe we do not necessarily have to use more different lengths at lower notes but instead just 
+  stay at using 3 lengths but quantize them even more coarsely at lower notes. That could mean, for 
+  example, to replace the  c1 = c2-1; c3=c2+1;  rule by  c1 = c2-k; c3=c2+k;  where k is some 
+  integer >= 1 that depends on the note. But maybe the switching between different values of k 
+  would cause discontinuities, so maybe we should indeed use 5 frequencies. If c3 is now the 
+  center, we could use  c1=c3-k-1; c2=c3-k; c4=c3+k; c5=c3+k+1;  and their probabilities p1,..,p5
+  would be chosen to smoothly transition between different settings. There would be some sort of
+  interpolation/blending going on between p1-vs-p2 and p3-vs-p4. That would simulate transitioning
+  smoothly between k and k+1 in the more naive approach with only 3 lengths.
+
 - Maybe we could experiment with switching the frequencies not after each and every completed 
   cycle but after some number n of completed cycles. Maybe that number n could depend on the 
   desired mean frequency. For higher frequencies, we could let more cycles pass before we switch 

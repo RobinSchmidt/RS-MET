@@ -109,12 +109,16 @@ Zrythm:
 https://www.zrythm.org/en/index.html
 https://gitlab.zrythm.org/zrythm/zrythm
 
-SoundCraft:
+SoundCraft
 https://github.com/storytold/soundcraft
 -Open-source, clean-room reimplementation of Avid Pro Tools, rebuilt in pure Rust.
--The same developer has a bunch of other reimplementations of popular software, too - among them 
- much of the Adobe suite.
+-The same developer ("ArtCraft") has a bunch of other reimplementations of popular software, too.
+ Among them much of the Adobe suite. See:  https://getartcraft.com/apps
  
+LoopCraft
+https://github.com/storytold/loopcraft
+-Clone of FL Studio from the ArtCraft developer
+
 Radium
 https://www.radium.dog/
 https://github.com/kmatheussen/radium
@@ -151,6 +155,11 @@ Gridline
 https://github.com/lolitemaultes/Gridline
 -Music workstation built around the grid. Channel rack, step sequencer, piano roll, playlist, mixer.
 -FL alike. Opens FL Studio projects (.flp)
+
+AI Music Studio
+https://github.com/pierrecinema/ai-music-studio
+-DAW with AI features (stem separation, audio-to-midi, vocal synthesis, ...)
+-Currently only for Windows.
 
 ----------------------------------------------------------------------------------------------------
 Modular environments
@@ -501,6 +510,47 @@ https://github.com/GareBear99/Therum_JUCE-Plugin
 Quesynth (Pronounced “keh-synth”)
 https://github.com/mauro-moreno/quesynth/
 -Synth1 emulation written in Odin. Supports Synth1 .sy1 patches.
+
+Oxo Synth2
+https://oxo-music.com/products/oxo_synth2
+https://github.com/chab/oxo_synth2
+-A free, open-source recreation of Synth1, the classic freeware synthesizer by Daichi Laboratory
+
+TetraOP
+https://github.com/tiagolr/tetraop
+-Wavetable synth with four oscillators, FM, Unison, ring modulation and more.
+-Seems to be conceptually similar to Serum
+
+Chimera
+https://www.chimera.audio/
+https://github.com/jamesondh/chimera-vocal-synth
+-a physically modeled voice (lungs, vocal folds, throat, mouth).
+
+KnightDrum
+https://github.com/knightsnare/knightdrum
+https://knightsnare.com/
+-LinnDrum-inspired drum machine. Three machines, 297 beats, step sequencer, 378 swappable sound
+ chips. 
+
+MIKROSATELLIT
+https://github.com/trockenmoos-droid/MIKROSATELLIT
+-8-voice synth plugin based on real science
+
+trockenmoos audio – Plugins aus dem Salzkammergut
+https://github.com/trockenmoos-droid/moos-synth
+
+Kong M100
+https://github.com/Michi71/Kong_M100
+-Korg M1 inspired Rompler Synth
+
+Donald D500
+https://github.com/Michi71/Donald_D500
+-Roland D-50 inspired Synth with Linear Arithmetic (LA) synthesis
+ ...same developer has more: https://github.com/Michi71?tab=repositories
+
+Ensoniq ASR-10 Emulator
+https://github.com/dudumil/Ensoniq-ASR-10-Emulator
+-A hardware-level emulator of the Ensoniq ASR-10 (rack) sampler. It runs the original ROM.
 
 ----------------------------------------------------------------------------------------------------
 Effect Plugins
