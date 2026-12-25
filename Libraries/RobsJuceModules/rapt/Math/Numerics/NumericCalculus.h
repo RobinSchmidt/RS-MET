@@ -115,7 +115,7 @@ public:
   is more efficient than using the separate functions. It uses 3 function evaluations whereas you 
   would need 6, if you would call the function itself (1 evaluation) and derivative (2 evaluations) 
   and secondDerivative (3 evaluations). The result is exactly the same - it just avoids to compute 
-  some intermediate values values twice. */
+  some intermediate values twice. */
   template<class Tx, class F>
   static void derivativesUpTo2(const F& f, const Tx& x, const Tx& h, T* f0, T* f1, T* f2)
   {

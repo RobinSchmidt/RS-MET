@@ -297,7 +297,9 @@ void rsNumericDifferentiator<T>::stencilCoeffs(const T* x, int N, int d, T* c)
   // multipliers for some basic step-size h, i.e. a stencil -2,-1,0,1,2 means that we use values
   // f(x-2h),f(x-h),f(x),f(x+h),f(x+2h) to approximate the d-th derivative of f(x) at x
 
-  // see: http://web.media.mit.edu/~crtaylor/calculator.html for explanation of the algorithm
+  // See: http://web.media.mit.edu/~crtaylor/calculator.html for explanation of the algorithm.
+  // Update 2026: The URL is now down :-( and the snapshot on the waybackmachine is garbled. See:
+  // https://share.google/aimode/3FOfp3dgFrOIfU8cB
 
   // todo: use rsMatrix, write unit test
 

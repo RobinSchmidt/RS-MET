@@ -552,6 +552,11 @@ Ensoniq ASR-10 Emulator
 https://github.com/dudumil/Ensoniq-ASR-10-Emulator
 -A hardware-level emulator of the Ensoniq ASR-10 (rack) sampler. It runs the original ROM.
 
+GRM Monolith
+https://github.com/innermost47/grm-monolith
+-physical modeling synthesizer built with cppgrm and JUCE, coupling four vibrating bodies through 
+ modal synthesis and Sabine FDN room acoustics.
+
 ----------------------------------------------------------------------------------------------------
 Effect Plugins
 
@@ -2029,6 +2034,17 @@ https://github.com/cgzirim/seek-tune
 
 ----------------------------------------------------------------------------------------------------
 Unsorted:
+
+Open grid Sudio Plugins:
+https://opengrid.studio/
+https://opengrid.studio/#plugins
+https://github.com/MistaMin
+-Suite of 22 software projects
+
+Vulpus Labs:
+https://vulpuslabs.com/products/
+https://github.com/Vulpus-Labs
+
 
 AutoEq
 https://github.com/jaakkopasanen/AutoEq
